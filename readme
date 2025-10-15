@@ -1,0 +1,2 @@
+This project is a machine learning model designed to classify news articles as "REAL" or "FAKE". It leverages Natural Language Processing (NLP) techniques to process article text and a PassiveAggressiveClassifier from Scikit-learn to make predictions.
+The entire workflow is presented in a Google Colab notebook. This project uses the "Fake and Real News Dataset" from Kaggle. 
